@@ -40,13 +40,15 @@ The [skill](skill/SKILL.md) gives an AI assistant such as Claude the same rules.
 
 Tested on 87 short texts containing 64 mistakes. 31 of the texts were correct, many of them chosen to look suspicious.
 
+**When it reported an error, it was right every time: 53 out of 53.**
+
 | | Count |
 |---|---|
-| Found | **53 of 64 (83%)** |
-| Passed to a person | 7 |
-| Missed | 4 |
-| Correct text wrongly marked as an error | **0** |
-| Correct text it asked about | 6 of 31 |
+| Errors reported that were real | **53 of 53 (100%)** |
+| Mistakes found or passed to a person | **60 of 64 (94%)** |
+| Mistakes found without help | 53 of 64 (83%) |
+| Missed | 4 of 64 |
+| Correct texts it asked about | 6 of 31 |
 
 These texts were written before the checker first ran, and it was not changed after seeing the score. They were made for this project, so real books may give a different result. The skill has not been measured yet.
 
