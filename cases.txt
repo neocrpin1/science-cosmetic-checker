@@ -1,0 +1,113 @@
+# set | faults (comma separated, or -) | text
+# "practice" cases were used while writing the checker. "exam" cases were written before it first ran, and were not used to change it.
+practice | - | The force is $F = ma$.
+practice | unit_italic | The mass is $5\,kg$.
+practice | unit_italic,unit_space | The mass is $5kg$.
+practice | unit_space | The mass is $5\text{kg}$.
+practice | - | The mass is $5\,\text{kg}$.
+practice | unit_space | Add 25mL of acid.
+practice | - | Add 25 mL of acid.
+practice | formula_italic | Water is $H_2O$.
+practice | - | Water is $\text{H}_2\text{O}$.
+practice | formula_digits | Water is H2O.
+practice | function_italic | The component is $F sin\theta$.
+practice | - | The component is $F \sin\theta$.
+practice | variable_upright | We use $\text{F} = ma$.
+practice | charge_order | The ion is $\text{Ca}^{+2}$.
+practice | - | The ion is $\text{Ca}^{2+}$.
+practice | degree_zero | The water is at $40^0\text{C}$.
+practice | - | The water is at $40^\circ\text{C}$.
+practice | - | For an ideal gas, $PV = nRT$.
+practice | - | On dilution, $C_1V_1 = C_2V_2$.
+practice | - | Any number to the power zero is one, so $10^0 = 1$.
+practice | - | The acceleration is $2\,\text{m}\,\text{s}^{-2}$.
+practice | - | Its oxidation state is +2.
+practice | - | The second block has mass $2m$.
+practice | unit_italic,unit_space | The rod has length $2m$ and width 3 cm.
+exam | unit_italic | A trolley rolls $12\,m$ before it stops.
+exam | unit_italic | The lamp uses $60\,W$ of power.
+exam | unit_italic | Light of wavelength $550~nm$ falls on the slit.
+exam | unit_italic,unit_space | The car travels $3km$ in five minutes.
+exam | unit_italic,unit_space | A current of $4A$ flows through the coil.
+exam | unit_italic,unit_space | The wire is $2m$ long.
+exam | unit_italic | The speed of the ball is $15\,m\,s^{-1}$.
+exam | unit_italic | Heat supplied is $2.5\,kJ$, and the gas expands.
+exam | unit_space | The spring stores $18\text{J}$ of energy.
+exam | unit_space | A pressure of $101\mathrm{kPa}$ acts on the piston.
+exam | unit_space | The runner covers 400m in one lap.
+exam | unit_space | Dissolve 10g of salt in water.
+exam | unit_space | The signal has a frequency of 90MHz.
+exam | unit_space | The tank holds $20\mathrm{L}$ of petrol.
+exam | formula_italic | Limestone is mostly $CaCO_3$.
+exam | formula_italic | Passing $CO_2$ through lime water turns it milky.
+exam | formula_italic | The salt $NaCl$ dissolves easily.
+exam | formula_italic | Sulphate, $SO_4^{2-}$, stays in solution.
+exam | formula_italic | Plants release $O_2$ in sunlight.
+exam | formula_italic | The product is $Al_2(SO_4)_3$.
+exam | formula_italic | Copper gives $Cu^{2+}$ ions in water.
+exam | formula_digits | Rusting needs O2 and moisture.
+exam | formula_digits | Car batteries contain H2SO4.
+exam | formula_digits | Slaked lime is Ca(OH)2.
+exam | formula_digits | Ammonia, NH3, has a sharp smell.
+exam | formula_digits | The purple colour comes from KMnO4 in the flask.
+exam | formula_digits | Glucose is C6H12O6.
+exam | function_italic | The height is $h = l cos\alpha$.
+exam | function_italic | The pH is $-log[\text{H}^+]$.
+exam | function_italic | The work done is $W = nRT ln(V_2/V_1)$.
+exam | function_italic | The slope equals $tan\theta$.
+exam | function_italic | The current is $I = I_0 sin(\omega t)$.
+exam | function_italic | Use $sin^2 x + cos^2 x = 1$ here.
+exam | variable_upright | Ohm's law says $\text{V} = IR$.
+exam | variable_upright | The energy is $\mathrm{E} = hf$.
+exam | variable_upright | Its momentum is $p = \text{m}v$.
+exam | variable_upright | The density is $\text{d} = m/V$.
+exam | variable_upright | The initial velocity $\text{u}$ is zero.
+exam | variable_upright | The time taken is $\text{t} = 4\,\text{s}$.
+exam | charge_order | Aluminium forms $\text{Al}^{+3}$ ions.
+exam | charge_order | Magnesium loses two electrons to form $\mathrm{Mg}^{+2}$.
+exam | charge_order | The oxide ion is $\text{O}^{-2}$.
+exam | charge_order | Phosphate is written $\text{PO}_4^{-3}$ here.
+exam | charge_order | Iron can be present as Fe+3 in blood.
+exam | charge_order | Barium gives $\text{Ba}^{+2}$ in water.
+exam | degree_zero | The ramp is at an angle of $30^0$ to the floor.
+exam | degree_zero | Heat the mixture to $80^0\,\text{C}$.
+exam | degree_zero | The value of $\sin 45^0$ is about 0.71.
+exam | degree_zero | The two mirrors make an angle of $60^o$.
+exam | degree_zero | Water boils at $100^o\text{C}$.
+exam | degree_zero | The beam turns through $90^{0}$ at the prism.
+exam | formula_italic,unit_space | Mix $HCl$ with 50mL of water.
+exam | formula_digits,degree_zero | Warm the CuSO4 solution to $50^0\text{C}$.
+exam | variable_upright,unit_italic | Here $\text{F} = 20\,N$.
+exam | function_italic,degree_zero | The force is $10\,cos60^0$ newtons.
+exam | unit_italic,formula_italic | We burn $2\,mol$ of $CH_4$.
+exam | - | A second ball has mass $2m$ and the same speed.
+exam | - | The normal force is $N = mg$.
+exam | - | The kinetic energy is $\frac{1}{2}mv^2$.
+exam | - | The stretched spring gives $F = 3kx$.
+exam | - | The voltage across both is $2V$ when each has voltage $V$.
+exam | - | The two currents are $I_1$ and $I_2$, with $V_1 = I_1R_1$.
+exam | - | At constant temperature, $P_1V_1 = P_2V_2$.
+exam | - | The power is $P = VI$.
+exam | - | The charge on a capacitor is $Q = CV$.
+exam | - | The energy stored is $\frac{1}{2}CV^2$.
+exam | - | For $x = 0$, the value of $5^0$ is 1.
+exam | - | The number of atoms is $N = nN_A$.
+exam | - | The initial and final amounts are $N_0$ and $N$.
+exam | - | Manganese has oxidation state +7 in permanganate.
+exam | - | Carbon in methane is sp<sup>3</sup> hybridised.
+exam | - | The rate constant is $k = 0.02\,\text{s}^{-1}$.
+exam | - | Its specific heat is $4.2\,\text{J}\,\text{g}^{-1}\,\text{K}^{-1}$.
+exam | - | Thermal conductivity has the unit $\text{W}\,\text{m}^{-1}\,\text{K}^{-1}$.
+exam | - | A field of $3\,\text{N}\,\text{C}^{-1}$ acts on the charge.
+exam | - | The reaction gives $\text{Fe}^{3+}$ and $\text{SO}_4^{2-}$.
+exam | - | The formula of ozone is $\text{O}_3$.
+exam | - | Heat it to $80^\circ\text{C}$ for 10 minutes.
+exam | - | The distance is $s = ut + \frac{1}{2}at^2$.
+exam | - | The angle is 45° and the side is 3 cm.
+exam | - | Vitamin B12 contains cobalt.
+exam | - | In Question 2A, use $g = 9.8\,\text{m}\,\text{s}^{-2}$.
+exam | - | The pH is $-\log[\text{H}^+]$.
+exam | - | The weight along the slope is $Mg\sin\theta$.
+exam | - | The wave has $\lambda = 2L$ for a string of length $L$.
+exam | - | Total momentum is $m_1u_1 + m_2u_2$.
+exam | - | The half-life is $t_{1/2} = 5\,\text{h}$.

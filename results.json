@@ -1,0 +1,52 @@
+{
+ "set": "exam",
+ "texts": 87,
+ "clean_texts": 31,
+ "faults": 64,
+ "found": 53,
+ "asked": 7,
+ "missed": 4,
+ "false_errors": 0,
+ "clean_with_false_error": 0,
+ "clean_with_question": 6,
+ "by_type": {
+  "unit_italic": {
+   "found": 8,
+   "faults": 10,
+   "asked": 2
+  },
+  "unit_space": {
+   "found": 6,
+   "faults": 10,
+   "missed": 2,
+   "asked": 2
+  },
+  "formula_italic": {
+   "found": 7,
+   "faults": 9,
+   "asked": 2
+  },
+  "formula_digits": {
+   "found": 7,
+   "faults": 7
+  },
+  "function_italic": {
+   "found": 7,
+   "faults": 7
+  },
+  "variable_upright": {
+   "found": 5,
+   "faults": 7,
+   "missed": 2
+  },
+  "charge_order": {
+   "found": 6,
+   "faults": 6
+  },
+  "degree_zero": {
+   "found": 7,
+   "faults": 8,
+   "asked": 1
+  }
+ }
+}
